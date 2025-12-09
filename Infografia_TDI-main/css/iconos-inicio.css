@@ -1,0 +1,33 @@
+/* ICONOS DE APLICACIONES */
+.iconos-escritorio{
+    font-family: "Jersey 10", sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-content:flex-start;
+    row-gap: 1.3rem;
+    column-gap: 5rem;
+    margin-top: 1rem;
+    width: auto;
+    height: 624.463px;
+    line-height: normal;
+}
+
+.icon{
+    text-align: center;
+    width: auto;
+    height: auto;
+    cursor: pointer;
+    p{
+        margin: 0px;
+    }
+    img{
+        width: 60px;
+        height: 60px;
+    }
+    a{
+        text-decoration: none;
+        color: black;
+    }
+}

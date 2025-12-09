@@ -1,0 +1,99 @@
+/* ---------- ESTILOS DE LA VENTANA DEL NAVEGADOR ---------- */
+
+.ventana[data-ventana="navegador"] {
+    max-height: 600px;
+    overflow-y: scroll;   
+}
+
+.ventana[data-ventana="navegador"] .ventana-body{
+    padding: 0;
+    margin: 1rem;   
+}
+
+.buscador{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #B0B0B0;   
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.buscador .url{
+    font-family: Times;
+    font-size: 1rem;
+    background-color: #e9eae7; 
+    width: 100%;
+    padding: 0.2rem;
+    margin: 0 1rem;
+}
+
+.url-arrows{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+}
+
+.url-options{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+}
+
+.titulo-versus{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-family: "Jersey 10", sans-serif;
+    font-size: 3.2rem;
+    font-weight: 400;
+}
+
+.subtitulo-versus{
+    font-family: "Jersey 15", sans-serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+
+.sub{
+    margin-bottom: 5rem;
+}
+
+.datos-uso-ia{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.imagen-box{
+    display: flex;
+    justify-content: center;
+}
+
+.imagen-box img{
+    width: 280px;
+    margin: 5rem 0;
+}
+
+.mp3-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem 7rem;
+}
+
+.box-2{
+    flex-direction: row-reverse;
+}
+
+.mp3-box img{
+    width: 300px;
+}
+
+.mp3-box h3{
+    font-size: 2rem;
+}

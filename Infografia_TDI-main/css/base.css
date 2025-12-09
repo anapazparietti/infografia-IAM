@@ -1,0 +1,107 @@
+/* ======================== ======================== */
+/* ESTILOS DE BASE: DOCUMENTO, TIPOGRAFÍA, ICONOS, VENTANAS GENERAL, ETC.*/
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 16px; 
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Oculta la barra de scroll */
+}
+
+body{
+    margin: 1vh 2vw;
+    background-image: url(/data/inicio/pantalla_fondo.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    line-height: 1.6;
+    overflow: hidden;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+/* ---------- ESTILOS DE LAS VENTANAS EN GENERAL ---------- */
+
+.ventana{
+    display: none;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    width: 80%;
+    background-color: #F6F2E4;
+    border-style: solid;
+    border-width: 3px;
+    border-color: white #808080 #808080 white;
+}
+
+.ventana-body{
+    padding: 1rem;
+}
+
+/* ---------- BARRA DE TÍTULO DE LAS VENTANAS ---------- */
+
+.nav-barra{
+    position: sticky;
+    top: 0;
+    height: 30px;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 0.3rem;
+    align-items: center;
+    background: var(--barra-de-arriba, linear-gradient(90deg, #224A7D 2.88%, #3068B0 27.4%, #3E86E3 100%));
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) inset;
+}
+
+.titulo-barra{
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    color: white;
+}
+
+.icon-barra{
+    width: 20px;
+    height: 20px;
+    margin-right: 0.3rem;
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.name-barra{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    h5{
+        margin: 0px;
+    }
+}
+
+.controles-barra{
+    display: flex;
+    align-items: center;
+    gap: 0.1rem;
+    width: 64px;
+    height: 21px;
+}
+
+.control-item{
+    background: #FFF;
+    box-shadow: 0 4px 3px 0 rgba(0, 0, 0, 0.25);
+    border: none;
+    color: black;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    padding: 0px;    
+}
