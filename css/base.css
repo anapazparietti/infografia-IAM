@@ -15,7 +15,7 @@ html{
 
 body{
     margin: 1vh 2vw;
-    background-image: url(../data/inicio/pantalla_fondo.png);
+    background-image: url(/data/inicio/pantalla_fondo.png);
     background-position: top;
     background-repeat: no-repeat;
     background-size: cover;
