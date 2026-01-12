@@ -12,7 +12,7 @@ inicioBtn.addEventListener('click', () => {
 
     // Opcional: cerrar el menú al hacer clic fuera
     document.addEventListener('click', (e) => {
-        if (!inicioBtn.contains(e.target) && !contenidoInicio.contains(e.target) && !contenidoProgramas.contains(e.target)) {
+        if (!inicioBtn.contains(e.target) && !contenidoInicio.contains(e.target)) {
             contenidoInicio.style.display = 'none';
             contenidoProgramas.style.display = 'none';
         }

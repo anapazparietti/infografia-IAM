@@ -47,6 +47,7 @@ const advertencia = document.getElementById("warningCopy");
         artistaDerecha.textContent = cancion.artista;
     }
 
+
     // Botones controlador (play, pausa, atrás, adelante)
     document.getElementById("play").addEventListener("click", () => {
         if (player2.paused) {
@@ -55,6 +56,8 @@ const advertencia = document.getElementById("warningCopy");
             player2.pause();
         }
     });
+
+
 
     document.getElementById("next").addEventListener("click", () => {
         index = (index + 1) % info.length;
@@ -71,6 +74,22 @@ const advertencia = document.getElementById("warningCopy");
         const i = parseInt(item.dataset.index, 10);
         cargarCancion(i);
     });
+});
+
+// PARAR MUSICA AL SALIR DEL REPRODUCTOR
+function stopSongMp3() {
+    if(!player2.paused){
+        player2.pause();
+        player2.currentTime = 0;
+    }else {
+        return;
+    }
+}
+
+let closeBtnMp3 = document.getElementById("close-btnMp3");
+
+closeBtnMp3.addEventListener('click', ()=>{
+    stopSongMp3();
 });
 
 });

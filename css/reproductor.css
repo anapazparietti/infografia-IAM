@@ -5,9 +5,11 @@
     background-color: #91b4c8;
     width: 600px;
     height: 320px;
+    
     overflow: scroll; /*Esconde la barra de scroll*/
-    scrollbar-width: none; /* Esconde la barra de scroll para otros navegadores que da error */
+    scrollbar-width: none; /*Esconde la barra de scroll para otros navegadores que da error */
     -ms-overflow-style: none;
+    
 }
 
 .ventana[data-ventana="musica"] .ventana-body {

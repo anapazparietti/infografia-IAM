@@ -93,20 +93,7 @@
     height: auto;
 }
 
-.volver-atras {
-    background: none;
-    box-shadow: none;
-    border: 1px solid gray;
-    cursor: pointer;
-    width: 130px;
-    height: 37px;
-    padding: 0px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #000;
-    font-size: 24px;
-}
+
 
 .nav-evento{
     display: flex;
@@ -144,11 +131,21 @@
     height: auto;
 }
 
+
+
 .dato-evento ul{
-    font-size: 24px;
+    list-style: none;
+    font-size: 20px;
     margin: 0.4rem 0;
     padding: 0px 1rem  ;
 }
+
+.dato-evento img{
+    width: 100%;
+    max-height: 50%;
+    object-fit: contain;
+}
+
 
 /* Clase agregada desde js para mostrar la ventana */
 .ventana[data-ventana="calendar-eventos"].visible{

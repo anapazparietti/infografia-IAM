@@ -45,7 +45,6 @@ let index = 0;
 function renderEvento(){
 let datoVisible = eventosLinea[index];
 datos.innerHTML = `
-    <button class="volver-atras">VOLVER ATRÁS</button>
     <div class="nav-evento">
         <button class="anterior-evento">
         <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M17.5 22.5L10 15L17.5 7.5L19.25 9.25L13.5 15L19.25 20.75L17.5 22.5Z" fill="#1D1B20"/></svg>
@@ -62,7 +61,9 @@ datos.innerHTML = `
             <ul>
                 <li>${datoVisible.dato}</li>
             </ul>
+            <div class="imagen-evento">
             <img src=${datoVisible.img} alt="">
+            </div>
         </div>
 `;
 
